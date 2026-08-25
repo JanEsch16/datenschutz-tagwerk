@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutz — Tagwerk</title>
+<title>Datenschutz und Impressum — Tagwerk</title>
 <style>
 :root{
   --bg:#F7F6F3; --card:#FFFFFF; --ink:#1A1917; --ink2:#514E48; --ink3:#8A857C;
@@ -26,6 +26,7 @@ body{background:var(--bg);color:var(--ink);margin:0;
 main{max-width:68ch;margin:0 auto}
 h1{font-size:32px;line-height:1.2;margin:0 0 6px;text-wrap:balance}
 .sub{color:var(--ink3);margin:0 0 40px;font-size:15px}
+.klein{color:var(--ink3);font-size:14px;margin:0 0 8px}
 h2{font-size:19px;margin:38px 0 10px;text-wrap:balance}
 p,li{color:var(--ink2)}
 ul{padding-left:20px}
@@ -34,29 +35,31 @@ strong{color:var(--ink)}
   padding:18px 20px;margin:22px 0}
 code{background:var(--card);border:1px solid var(--line);border-radius:5px;
   padding:1px 6px;font-size:14px}
-footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
-  color:var(--ink3);font-size:14px}
 a{color:var(--accent)}
+.impressum{margin-top:56px;padding-top:22px;border-top:1px solid var(--line)}
+.impressum h2{font-size:15px;font-weight:600;color:var(--ink3);
+  margin:0 0 10px;letter-spacing:.02em}
+.impressum p,.impressum address{color:var(--ink3);font-size:14px;
+  line-height:1.6;font-style:normal;margin:0 0 10px}
+.impressum a{color:var(--ink3);text-decoration:underline}
+footer{margin-top:28px;color:var(--ink3);font-size:13px}
 </style>
 </head>
 <body>
 
 <main>
-<h1>Datenschutzerklärung für Tagwerk</h1>
-<p class="sub">Android-App „Tagwerk – Gewohnheiten“ · Stand: 24. August 2026</p>
-
-<h2>Verantwortlich im Sinne der DSGVO</h2>
-<div class="box">
-Jan-F. Eschenfelder<br>
-Im Hausfeld 7, 40764 Langenfeld<br>
-E-Mail: <a href="mailto:tagwerk@gmail.com">tagwerk@gmail.com</a>
-</div>
+<h1>Datenschutz und Impressum</h1>
+<p class="sub">Android-App „Tagwerk – Gewohnheiten“ · Stand: 25. August 2026</p>
 
 <h2>Die kurze Fassung</h2>
 <p><strong>Tagwerk erhebt keine personenbezogenen Daten und überträgt keine
 Daten an den Anbieter oder an Dritte.</strong> Die App kommt ohne Konto,
 ohne Anmeldung und ohne Serververbindung aus. Sie funktioniert vollständig
 im Flugmodus.</p>
+
+<h2>Verantwortlich im Sinne der DSGVO</h2>
+<p>Verantwortlicher für die Datenverarbeitung ist die im Impressum am Ende
+dieser Seite genannte Person unter der dort angegebenen Anschrift.</p>
 
 <h2>Welche Daten entstehen und wo sie bleiben</h2>
 <p>Alles, was du in Tagwerk einträgst — Sporteinheiten, Haken, Gewicht,
@@ -102,9 +105,9 @@ eigenen Speicher den Zeitpunkt des ersten Starts. Dafür wird kein Konto und
 keine Kennung verwendet.</p>
 
 <h2>Kontaktaufnahme</h2>
-<p>Schreibst du an die oben genannte Adresse, verarbeite ich die Angaben aus
-deiner Nachricht ausschließlich, um sie zu beantworten. Rechtsgrundlage ist
-das berechtigte Interesse an der Beantwortung von Anfragen
+<p>Schreibst du an die im Impressum genannte Adresse, verarbeite ich die
+Angaben aus deiner Nachricht ausschließlich, um sie zu beantworten.
+Rechtsgrundlage ist das berechtigte Interesse an der Beantwortung von Anfragen
 (Art. 6 Abs. 1 lit. f DSGVO). Die Nachrichten werden gelöscht, sobald sie
 nicht mehr gebraucht werden.</p>
 
@@ -126,8 +129,8 @@ Einschränkung, Datenübertragbarkeit und Widerspruch zu, ebenso das
 Beschwerderecht bei einer Aufsichtsbehörde. Da der Anbieter dieser App keine
 personenbezogenen Daten von dir verarbeitet, laufen Auskunfts- und
 Löschersuchen praktisch ins Leere — deine Daten liegen bereits vollständig und
-ausschließlich bei dir. Für Fragen erreichst du den Verantwortlichen unter der
-oben genannten Adresse.</p>
+ausschließlich bei dir. Für Fragen erreichst du den Verantwortlichen über die
+im Impressum angegebene Adresse.</p>
 
 <h2>Kinder</h2>
 <p>Tagwerk richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich
@@ -137,8 +140,22 @@ keine Daten von ihnen.</p>
 <p>Ändert sich an der Verarbeitung etwas, wird diese Erklärung angepasst und
 das Datum oben aktualisiert.</p>
 
-<footer>Tagwerk ist ein privates Projekt. Diese Erklärung beschreibt den
-Stand der oben genannten Fassung der App.</footer>
+<section class="impressum" id="impressum">
+<h2>Impressum</h2>
+<p>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</p>
+<address>
+Jan-F. Eschenfelder<br>
+Im Hausfeld 7<br>
+40764 Langenfeld<br>
+Deutschland<br>
+E-Mail: <a href="mailto:tagwerk@gmail.com">tagwerk@gmail.com</a>
+</address>
+<p>Tagwerk ist ein privates Einzelprojekt. Es besteht keine Eintragung im
+Handelsregister, keine Umsatzsteuer-Identifikationsnummer und keine
+berufsrechtliche Aufsicht.</p>
+</section>
+
+<footer>Diese Erklärung beschreibt den Stand der oben genannten Fassung der App.</footer>
 </main>
 </body>
 </html>

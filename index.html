@@ -49,7 +49,7 @@ footer{margin-top:28px;color:var(--ink3);font-size:13px}
 
 <main>
 <h1>Datenschutz und Impressum</h1>
-<p class="sub">Android-App „Tagwerk – Gewohnheiten“ · Stand: 25. August 2026</p>
+<p class="sub">Android-App „Tagwerk – Gewohnheiten“ · Stand: 28. August 2026</p>
 
 <h2>Die kurze Fassung</h2>
 <p><strong>Tagwerk erhebt keine personenbezogenen Daten und überträgt keine
@@ -71,9 +71,18 @@ selbst ein Backup schreibst und die entstandene Datei weitergibst.</p>
 <h2>Berechtigungen</h2>
 <p>Tagwerk fordert keine Berechtigungen an, die Zugriff auf Geräteinhalte
 geben — kein Standort, keine Kontakte, keine Kamera, kein Mikrofon, kein
-Speicherzugriff, keine Gesundheitsdaten. Im Manifest stehen genau drei
-Einträge, und alle drei gehören zur Kaufabwicklung:</p>
+Speicherzugriff, keine Gesundheitsdaten. Im Manifest stehen fünf Einträge:</p>
 <ul>
+<li><code>android.permission.POST_NOTIFICATIONS</code> — damit die App
+Erinnerungen anzeigen darf. Sie wird nicht beim Start abgefragt, sondern erst
+in dem Moment, in dem du die erste Erinnerung einschaltest, und lässt sich in
+den Android-Einstellungen jederzeit widerrufen. Der Text jeder Erinnerung
+entsteht auf deinem Gerät aus deinen eigenen Einträgen; dafür wird nichts
+gesendet und nichts abgerufen.</li>
+<li><code>android.permission.RECEIVE_BOOT_COMPLETED</code> — damit
+eingestellte Erinnerungen einen Neustart des Geräts überleben. Die App wird
+dabei nicht sichtbar gestartet, sie stellt nur ihre Wecker neu. Ohne
+eingeschaltete Erinnerungen passiert dabei gar nichts.</li>
 <li><code>com.android.vending.BILLING</code> — Kauf von Tagwerk Pro über
 Google Play.</li>
 <li><code>android.permission.INTERNET</code> und
